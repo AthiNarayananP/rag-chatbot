@@ -14,7 +14,7 @@ from langchain_core.runnables import RunnablePassthrough
 # ──────────────────────────────────────────────
 # CONFIGURATION
 # ──────────────────────────────────────────────
-FILE_PATH = r"C:\athi_program\text_red\park.txt"
+FILE_PATH = r"data/park.txt"
 INDEX_DIR = "faiss_index"
 HASH_FILE = os.path.join(INDEX_DIR, "file_hash.txt")
 PATH_FILE = os.path.join(INDEX_DIR, "file_path.txt")
