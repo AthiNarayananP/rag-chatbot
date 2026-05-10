@@ -1,0 +1,73 @@
+🚀 How to Run RAG Chatbot (Step-by-Step)
+
+----------------------------------------
+STEP 1: Clone the repository
+----------------------------------------
+git clone https://github.com/AthiNarayananP/rag-chatbot.git
+
+cd rag-chatbot
+
+
+----------------------------------------
+STEP 2: Create virtual environment (recommended)
+----------------------------------------
+python -m venv venv
+
+Activate (Windows):
+venv\Scripts\activate
+
+
+----------------------------------------
+STEP 3: Install dependencies
+----------------------------------------
+pip install -r requirements.txt
+
+
+----------------------------------------
+STEP 4: Install & Setup Ollama
+----------------------------------------
+Download Ollama from:
+https://ollama.com/
+
+Check installation:
+ollama list
+
+If model not available:
+ollama pull llama3.2
+
+
+----------------------------------------
+STEP 5: Prepare input file
+----------------------------------------
+Make sure this file exists:
+data/park.txt
+
+Add your own content inside it.
+
+
+----------------------------------------
+STEP 6: Run the chatbot
+----------------------------------------
+python main.py
+
+
+----------------------------------------
+EXPECTED OUTPUT
+----------------------------------------
+🔥 USING FILE: data/park.txt
+[+] Building new index...
+[+] Index rebuilt successfully
+
+Ready! Ask questions about your document.
+
+
+----------------------------------------
+STEP 7: Ask questions
+----------------------------------------
+Examples:
+🔹 Basic Questions
+What is Computer Vision?
+What is the main goal of computer vision?
+Which industries use computer vision?
+What techniques are used in computer vision?
+What is image processing?
